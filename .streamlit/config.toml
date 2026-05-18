@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00E5FF" # Neon Cyber Blue
+backgroundColor = "#0A0F1D" # Deep Dark Space
+secondaryBackgroundColor = "#161F38" # Card/Sidebar Blue
+textColor = "#E2E8F0" # Crisp Text White
+font = "monospace"
